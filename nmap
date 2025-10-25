@@ -1,0 +1,31 @@
+# Run a simple scan on IP 10.0.2.2
+nmap 10.0.2.2
+
+# Nmap version and scan start time
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-10-24 22:08 EDT
+
+# Scan result for target host
+Nmap scan report for 10.0.2.2
+
+# Host is active and responded in 0.0053 seconds
+Host is up (0.0053s latency).
+
+# 994 ports were filtered (likely blocked by firewall)
+Not shown: 994 filtered tcp ports (no-response)
+
+# Column headers: Port, State, Service
+PORT     STATE SERVICE
+
+# Open ports and corresponding services
+135/tcp   open  msrpc          # Windows RPC service
+445/tcp   open  microsoft-ds   # SMB file sharing service
+902/tcp   open  iss-realsecure # VMware authentication or IDS
+912/tcp   open  apex-mesh      # VMware guest/host communication
+2179/tcp  open  vmrdp          # Virtual machine RDP (Hyper-V)
+3306/tcp  open  mysql          # MySQL database server
+
+# Detected MAC address (no vendor info found)
+MAC Address: 52:55:0A:00:02:02 (Unknown)
+
+# Summary of scan duration and status
+Nmap done: 1 IP address (1 host up) scanned in 5.58 seconds
